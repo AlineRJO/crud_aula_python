@@ -42,16 +42,16 @@ Este é um projeto prático para aprendizao de conceitos de strings e seus méto
    ```bash
    pip install fastapi uvicorn sqlalchemy regex python-multipart email-validator
    ```
-Obs: Opcional configurar o .venv para instalar tudo no ambiente virtual antes de instalar os pacotes
-    1.1 Configuração venv
+   Obs: Opcional configurar o .venv para instalar tudo no ambiente virtual antes de instalar os pacotes
+   1.1 Configuração venv
       ```bash
       py -m venv .venv
       ```
-    1.2 Ativando o ambiente no Windowns
+   1.2 Ativando o ambiente no Windowns
       ```bash
       .venv\Scripts\activate
       ```
-    1.3 Link de Referência
+   1.3 Link de Referência
       [text](https://packaging.python.org/en/latest/guides/installing-using-pip-and-virtual-environments/)
 
 
